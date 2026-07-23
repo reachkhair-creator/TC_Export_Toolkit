@@ -222,20 +222,6 @@ TC_write_syslog()                   // TC system log
 
 ---
 
-## Project Structure
-
-```
-TC_Export_Toolkit/
-├── src/
-│   ├── TC_Export_Toolkit.c   ← Main source (ITK C)
-│   └── Makefile              ← TC SDK build rules
-├── docs/
-│   └── LinkedIn_Post.txt     ← LinkedIn post (copy-paste ready)
-└── README.md                 ← This file
-```
-
----
-
 ## Limitations & Notes
 
 - **STEP export** requires NX Managed Process — cannot run pure ITK without NX installed
